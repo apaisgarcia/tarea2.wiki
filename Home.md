@@ -1,5 +1,7 @@
 # Tarea 2 
 
+##  Crear repositorios y ramas
+
 Empezamos creando un nuevo repositorio.
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95554474-8316dc00-0a10-11eb-91f5-2e1dbff0d71d.png)
@@ -93,4 +95,8 @@ Aquí se pueden ver los cambios en la rama master
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95565153-0db30780-0a20-11eb-83f8-83bf6d26f44c.png)
 
-## Otra situación de merge (pagina 16)
+## Diferntes situaones ```sh
+$ git merge <nombre de la rama>
+
+``` 
+me quedé (pagina 16)
