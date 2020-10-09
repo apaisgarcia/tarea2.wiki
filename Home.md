@@ -80,3 +80,7 @@ $ git branch -d <nombre de la rama>
 _Tambien se puede borrar la rama, yo en este caso no lo voy a hacer._ (pero ahí dejo el código)
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95559953-d68d2800-0a18-11eb-951d-bed521965dc2.png)
+
+A la hora de unir las ramas me pide que confirme que todo está bien y me sale un mensaje de Pull requests
+
+
