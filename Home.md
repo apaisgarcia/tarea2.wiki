@@ -8,6 +8,24 @@ Ahora que ya tenemos un nuevo repositorio creo una carpeta en mi PC con 2 commit
 
 Creamos una carpeta en el escritorio llama tarea2 con dos archivos
 
+![imagen](https://user-images.githubusercontent.com/71660964/95555451-1ac8fa00-0a12-11eb-8a84-501f6ef097cb.png)
+
+Ahora vamos a subir esos archivos a nuestro GitHub
+
+```sh
+$ git init
+$ git add <nombre_archivo>
+$ git commit -m "comentario"
+$ git remote add origin <URL>
+$ git push origin master
+```
+Explicación del código utilizado anteriormente:
+
+>git init -> iniciamos el repositorio
+>git add -> añadimos un archivo a seguimiento
+>git commit -m -> hacemos el commit y -m sirve para dejar un comentario
+>git remote and origin -> le decimos donde deb estar ubicado el proyecto en nuestra carpeta de GitHub y añadimos origin
+>git push origin master -> subimos el código a la rama master (la principal)
 
 
 
