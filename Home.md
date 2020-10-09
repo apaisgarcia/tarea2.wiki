@@ -64,3 +64,18 @@ Aprovechamos para crear un archivo llamado showing.md y hacerle seguimiento y  c
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95559080-7b0e6a80-0a17-11eb-9e88-25590422d55b.png)
 
+Nos posicionamos en master y unimos la rama a master
+
+```sh
+$ git merge <nombre de la rama>
+
+```
+
+![imagen](https://user-images.githubusercontent.com/71660964/95559545-3a632100-0a18-11eb-9aaf-742493795d02.png)
+
+```sh
+$ git branch -d <nombre de la rama>
+
+```
+_Tambien se puede borrar la rama, yo en este caso no lo voy a hacer._ (pero ahí dejo el código)
+
