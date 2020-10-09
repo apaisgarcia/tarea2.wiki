@@ -21,7 +21,7 @@ $ git push origin master
 ```
 Explicación del código utilizado anteriormente:
 
->git init -> iniciamos el repositorio
+>git init = iniciamos el repositorio
 >git add -> añadimos un archivo a seguimiento
 >git commit -m -> hacemos el commit y -m sirve para dejar un comentario
 >git remote and origin -> le decimos donde deb estar ubicado el proyecto en nuestra carpeta de GitHub y añadimos origin
