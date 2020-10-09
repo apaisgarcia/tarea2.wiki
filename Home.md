@@ -79,3 +79,4 @@ $ git branch -d <nombre de la rama>
 ```
 _Tambien se puede borrar la rama, yo en este caso no lo voy a hacer._ (pero ahí dejo el código)
 
+![imagen](https://user-images.githubusercontent.com/71660964/95559953-d68d2800-0a18-11eb-951d-bed521965dc2.png)
