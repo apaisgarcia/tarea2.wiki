@@ -95,8 +95,7 @@ Aquí se pueden ver los cambios en la rama master
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95565153-0db30780-0a20-11eb-83f8-83bf6d26f44c.png)
 
-## Diferntes situaones ```sh
-$ git merge <nombre de la rama>
+## Diferentes situaciones ```sh $ git merge <nombre de la rama> ``` 
 
-``` 
+
 me quedé (pagina 16)
