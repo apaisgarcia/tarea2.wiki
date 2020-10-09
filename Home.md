@@ -32,4 +32,13 @@ Explicación del código utilizado anteriormente:
 ![imagen](https://user-images.githubusercontent.com/71660964/95556612-db031200-0a13-11eb-9780-9a89914c1b21.png)
 ![imagen](https://user-images.githubusercontent.com/71660964/95556507-b60e9f00-0a13-11eb-87a8-59949cbf9884.png)
 
+Ahora vamos a ver la posición en la que nos encontramos, es decir, si estamos en master o otra rama.
+
+Para ello utilizamos el siguiente código:
+```sh
+$ git log --oneline
+```
+
+
+
 
