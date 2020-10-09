@@ -46,5 +46,10 @@ Podemos observar :
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95557284-e0149100-0a14-11eb-9d7c-89e81123de39.png)
 
+Ahora vamos a crear un rama llamada devel
 
+```sh
+$ git branch devel
+$ git log --oneline --decorate
+```
 
