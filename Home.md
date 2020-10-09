@@ -52,4 +52,7 @@ Ahora vamos a crear un rama llamada devel
 $ git branch devel
 $ git log --oneline --decorate
 ```
+![imagen](https://user-images.githubusercontent.com/71660964/95558103-0850bf80-0a16-11eb-94cf-1d63ea7e8dcf.png)
+
+Ahora nos vamos a posicionar en la rama creada (devel)
 
