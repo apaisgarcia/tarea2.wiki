@@ -27,9 +27,9 @@ Explicación del código utilizado anteriormente:
 * git remote and origin -> le decimos donde deb estar ubicado el proyecto en nuestra carpeta de GitHub y añadimos origin
 * git push origin master -> subimos el código a la rama master (la principal)
 
+
+![imagen](https://user-images.githubusercontent.com/71660964/95556686-fa01a400-0a13-11eb-9789-c2831e0f19f6.png)
 ![imagen](https://user-images.githubusercontent.com/71660964/95556612-db031200-0a13-11eb-9780-9a89914c1b21.png)
-
-
 ![imagen](https://user-images.githubusercontent.com/71660964/95556507-b60e9f00-0a13-11eb-87a8-59949cbf9884.png)
 
 
