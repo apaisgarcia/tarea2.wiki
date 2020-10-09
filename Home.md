@@ -30,4 +30,6 @@ Explicación del código utilizado anteriormente:
 
 
 
+![imagen](https://user-images.githubusercontent.com/71660964/95556507-b60e9f00-0a13-11eb-87a8-59949cbf9884.png)
+
 
