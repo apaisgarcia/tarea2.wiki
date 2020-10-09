@@ -38,7 +38,13 @@ Para ello utilizamos el siguiente código:
 ```sh
 $ git log --oneline
 ```
+Podemos observar : 
 
+1. la dirección en la que estamos HEAD -> master 
+2. el número de commit 
+3. los comentarios de los commit realizados
+
+![imagen](https://user-images.githubusercontent.com/71660964/95557284-e0149100-0a14-11eb-9d7c-89e81123de39.png)
 
 
 
