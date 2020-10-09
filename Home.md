@@ -92,3 +92,5 @@ Reviso los cambios y añado, hago un merge desde la interfaz (Se comprueba que n
 Aquí se pueden ver los cambios en la rama master
 
 ![imagen](https://user-images.githubusercontent.com/71660964/95565153-0db30780-0a20-11eb-83f8-83bf6d26f44c.png)
+
+## Otra situación de merge (pagina 16)
