@@ -56,3 +56,11 @@ $ git log --oneline --decorate
 
 Ahora nos vamos a posicionar en la rama creada (devel)
 
+```sh
+$ git checkout <nombre de la rama>
+
+```
+Aprovechamos para crear un archivo llamado showing.md y hacerle seguimiento y  commit
+
+![imagen](https://user-images.githubusercontent.com/71660964/95559080-7b0e6a80-0a17-11eb-9e88-25590422d55b.png)
+
