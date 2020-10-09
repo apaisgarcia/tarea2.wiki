@@ -83,4 +83,5 @@ _Tambien se puede borrar la rama, yo en este caso no lo voy a hacer._ (pero ahí
 
 A la hora de unir las ramas me pide que confirme que todo está bien y me sale un mensaje de Pull requests
 
+![imagen](https://user-images.githubusercontent.com/71660964/95564478-2838b100-0a1f-11eb-9e43-f562ac21a569.png)
 
